@@ -1,8 +1,0 @@
-2025-09-20 15:16:27,832 [INFO]: Rerun可视化节点启动 [main.py:384]  [run]
-2025-09-20 15:16:27,838 [INFO]: [Rerun] 可视化线程已启动 [main.py:294]  [_rerun_update_thread]
-2025-09-20 15:16:32,623 [INFO]: [Visualization Node] 节点初始化成功 / Node initialized successfully [event_loop.py:497]  [run]
-2025-09-20 15:16:32,624 [INFO]: [Visualization Node] 节点使用线程池 / Node use thread pool [event_loop.py:508]  [run]
-2025-09-20 15:16:39,017 [INFO]: [Visualization Node] 所有输入已关闭 / All inputs closed [event_loop.py:230]  [<lambda>]
-2025-09-20 15:16:39,021 [INFO]: [Visualization Node] 事件循环结束 / Event loop ended [event_loop.py:589]  [run]
-2025-09-20 15:16:39,026 [INFO]: [Rerun] 可视化线程已结束 [main.py:380]  [_rerun_update_thread]
-2025-09-20 15:16:39,027 [INFO]: Rerun可视化节点已关闭 [main.py:400]  [run]

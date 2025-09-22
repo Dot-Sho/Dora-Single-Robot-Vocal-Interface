@@ -1,21 +1,0 @@
-`torch_dtype` is deprecated! Use `dtype` instead!
-Fetching 1 files:   0%|          | 0/1 [00:00<?, ?it/s]Fetching 1 files: 100%|██████████| 1/1 [00:00<00:00, 4161.02it/s]
-Fetching 1 files:   0%|          | 0/1 [00:00<?, ?it/s]Fetching 1 files: 100%|██████████| 1/1 [00:00<00:00, 28728.11it/s]
-`torch_dtype` is deprecated! Use `dtype` instead!
-Device set to use cuda:0
-`return_token_timestamps` is deprecated for WhisperFeatureExtractor and will be removed in Transformers v5. Use `return_attention_mask` instead, as the number of frames can be inferred from it.
-You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
-[INFO] 对
-[INFO] 我觉得对自己的提升你就应该要
-[INFO] 感谢观看
-[INFO] 我想问一下就是说如果说有机会的话
-[INFO] 我就是需要我因为我这个毕业到就是拿完店到
-[INFO] 有个两三个月的空中期在这个空中期之间的话需要我几天去学习或者说要介绍
-[INFO] 感谢观看 谢
-[INFO] 嗯啊啊啊啊
-[INFO] 谢谢观看 
-[INFO] 请不吝点赞 订阅 转发 打赏支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与
-[INFO] 请不吝点赞 订阅 转发 打赏支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与
-[INFO] 感谢您的
-[INFO] 请不吝点赞 订阅 转发 打赏支持明镜与点点栏目
-[2m2025-09-20T07:26:31.101437Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(01996604-663a-7955-a504-97a6cd3cfb13) was still not dropped after 1s -> ignoring it

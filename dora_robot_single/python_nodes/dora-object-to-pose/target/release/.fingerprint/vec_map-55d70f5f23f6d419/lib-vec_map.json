@@ -1,1 +1,0 @@
-{"rustc":12013579709055016942,"features":"[]","declared_features":"[\"eders\", \"serde\"]","target":4519262610945287840,"profile":2040997289075261528,"path":223553559004852685,"deps":[],"local":[{"CheckDepInfo":{"dep_info":"release/.fingerprint/vec_map-55d70f5f23f6d419/dep-lib-vec_map","checksum":false}}],"rustflags":[],"config":2069994364910194474,"compile_kind":0}

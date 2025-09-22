@@ -1,6 +1,0 @@
-send audio
-[2m2025-09-20T08:22:35.792890Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(01996637-c31f-71e0-89cb-e76be3173c01) was still not dropped after 1s -> ignoring it
-[2m2025-09-20T08:22:35.893007Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(01996637-c389-7318-a403-7fe5596ddaa3) was still not dropped after 1s -> ignoring it
-[2m2025-09-20T08:22:35.993103Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(01996637-c3f4-76af-a973-28af7b1b43e8) was still not dropped after 1s -> ignoring it
-[2m2025-09-20T08:22:36.093205Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(01996637-c45f-720c-8b04-333e83296ee4) was still not dropped after 1s -> ignoring it
-[2m2025-09-20T08:22:38.093708Z[0m [33m WARN[0m [2mdora_node_api::node[0m[2m:[0m timeout while waiting for drop tokens; closing 1 shared memory regions that might not yet been mapped.

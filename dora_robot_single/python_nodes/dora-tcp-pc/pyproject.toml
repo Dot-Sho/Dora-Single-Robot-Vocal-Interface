@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dora-tcp-pc"          # 包名（与 pip 安装名一致）
+version = "0.1.0"
+description = "Dora TCP 接收节点（边缘服务器端）"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+dependencies = [
+    "dora-rs >= 0.3.9",       # Dora 核心库
+    "pyarrow >= 15.0.0",       # 数据反序列化依赖
+    "numpy >= 1.22.0",         # 可选（若需处理数组数据）
+]
+
+[project.scripts]
+dora-tcp-pc = "dora_tcp_pc.tcp_pc:main"  # 入口脚本映射（模块路径:函数名）

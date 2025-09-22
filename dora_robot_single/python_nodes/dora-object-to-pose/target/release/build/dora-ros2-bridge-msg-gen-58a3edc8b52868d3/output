@@ -1,0 +1,4 @@
+cargo:warning='AMENT_PREFIX_PATH not set'
+cargo:rerun-if-env-changed=AMENT_PREFIX_PATH
+cargo:rerun-if-changed=
+cargo:rustc-env=DETECTED_AMENT_PREFIX_PATH=

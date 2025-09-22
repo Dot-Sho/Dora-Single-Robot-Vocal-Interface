@@ -1,0 +1,10 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Fetching 1 files:   0%|          | 0/1 [00:00<?, ?it/s]Fetching 1 files: 100%|██████████| 1/1 [00:00<00:00, 5698.78it/s]
+Fetching 1 files:   0%|          | 0/1 [00:00<?, ?it/s]Fetching 1 files: 100%|██████████| 1/1 [00:00<00:00, 48210.39it/s]
+`torch_dtype` is deprecated! Use `dtype` instead!
+Device set to use cuda:0
+`return_token_timestamps` is deprecated for WhisperFeatureExtractor and will be removed in Transformers v5. Use `return_attention_mask` instead, as the number of frames can be inferred from it.
+[INFO] 哦哦哦哦
+[INFO] 我觉得可以在意义上做一个开发
+[INFO] 谢谢观看 
+[2m2025-09-20T07:23:14.680643Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(01996601-5e66-7dcc-a965-7e160f2cf22a) was still not dropped after 1s -> ignoring it

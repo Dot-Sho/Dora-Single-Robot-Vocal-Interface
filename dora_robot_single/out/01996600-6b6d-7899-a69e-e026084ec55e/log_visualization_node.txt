@@ -1,0 +1,13 @@
+2025-09-20 15:22:08,071 [INFO]: Rerun可视化节点启动 [main.py:384]  [run]
+2025-09-20 15:22:08,075 [INFO]: [Rerun] 可视化线程已启动 [main.py:294]  [_rerun_update_thread]
+2025-09-20 15:22:12,839 [INFO]: [Visualization Node] 节点初始化成功 / Node initialized successfully [event_loop.py:497]  [run]
+2025-09-20 15:22:12,840 [INFO]: [Visualization Node] 节点使用线程池 / Node use thread pool [event_loop.py:508]  [run]
+2025-09-20 15:22:26,906 [INFO]: [收到whisper描述: 感谢您的 [main.py:200]  [handle_text_whisper]
+2025-09-20 15:22:29,224 [INFO]: [收到whisper描述: 是操作系统提供节的差异 [main.py:200]  [handle_text_whisper]
+2025-09-20 15:22:35,202 [INFO]: [收到whisper描述: 那些知识就算说像我们的这种现象或者说用所谓的 [main.py:200]  [handle_text_whisper]
+[2025-09-20T07:22:36Z ERROR re_grpc_client::message_proxy::write] Write messages call failed: gRPC error, message: "transport error"
+2025-09-20 15:22:37,634 [INFO]: [Visualization Node] 收到停止事件 / Received stop event [event_loop.py:224]  [<lambda>]
+2025-09-20 15:22:37,639 [INFO]: [Visualization Node] 事件循环结束 / Event loop ended [event_loop.py:589]  [run]
+2025-09-20 15:22:37,642 [INFO]: [Rerun] 可视化线程已结束 [main.py:380]  [_rerun_update_thread]
+2025-09-20 15:22:37,642 [INFO]: Rerun可视化节点已关闭 [main.py:400]  [run]
+[2025-09-20T07:22:37Z ERROR re_grpc_client::message_proxy::write] Failed to gracefully shut down message proxy client: channel closed

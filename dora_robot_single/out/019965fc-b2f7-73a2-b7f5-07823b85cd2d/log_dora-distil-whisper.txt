@@ -1,0 +1,26 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+  [2m2025-09-20T07:19:31.222657Z[0m [33m WARN[0m  [33mReqwest(reqwest::Error { kind: Request, url: "https://transfer.xethub.hf.co/xorbs/default/57a6ca305870098b3d426f8d859461bd538ada5c99e1d8bc188c3f62abb1fd61?X-Xet-Signed-Range=bytes%3D637599-67059332&X-Xet-Session-Id=01K5JZSSQMSJVK1E2TMQW1KNEC&Expires=1758356304&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmFuc2Zlci54ZXRodWIuaGYuY28veG9yYnMvZGVmYXVsdC81N2E2Y2EzMDU4NzAwOThiM2Q0MjZmOGQ4NTk0NjFiZDUzOGFkYTVjOTllMWQ4YmMxODhjM2Y2MmFiYjFmZDYxP1gtWGV0LVNpZ25lZC1SYW5nZT1ieXRlcyUzRDYzNzU5OS02NzA1OTMzMiZYLVhldC1TZXNzaW9uLUlkPTAxSzVKWlNTUU1TSlZLMUUyVE1RVzFLTkVDIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzU4MzU2MzA0fX19XX0_&Signature=aDzOBNPaltB~Mde6Ei5X~LqbShYgVDcUKCCarnslj67TTeQOg1oUPqVLUM4nMq5RqwA5WIuactAsjA3h8zhX-OdTxWoIRXD3KHIzzrKRW1jrcts6lkK9epoSPgt0LVNBCvSX7ce6K-QjqWKSkK4DcolD5skiC7B~M-5zkoalopka18-x5Zm7lZ7jj5NJzK6hdRa~jMOt7XfWPQrUUnbV9sA-UiQ9ILxrjcxINg9N7uj4J1ThVv-kWiNDVbniriR4cZ5WYagQjlT29Zy8UOQIyYQrtb5JLObhMDRfQELmGRjUynko6o-q9b1F7C9KdDmAhnyeCJz7GN6hoQeLlfTIlg__&Key-Pair-Id=K2L8F4GPSG1IFC", source: hyper_util::client::legacy::Error(Connect, Custom { kind: Other, error: Custom { kind: UnexpectedEof, error: "tls handshake eof" } }) }). Retrying...[0m
+    [2;3mat[0m /home/runner/work/xet-core/xet-core/cas_client/src/http_client.rs:226
+
+  [2m2025-09-20T07:19:31.222679Z[0m [33m WARN[0m  [33mRetry attempt #0. Sleeping 1.007318178s before the next attempt[0m
+    [2;3mat[0m /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/reqwest-retry-0.7.0/src/middleware.rs:171
+
+  [2m2025-09-20T07:19:31.222703Z[0m [33m WARN[0m  [33mReqwest(reqwest::Error { kind: Request, url: "https://transfer.xethub.hf.co/xorbs/default/057ab1c94052a0eed38abcc7a7ba07eeffa0a51272c6c66603c5fea1589158aa?X-Xet-Signed-Range=bytes%3D0-66155878&X-Xet-Session-Id=01K5JZSSQMSJVK1E2TMQW1KNEC&Expires=1758356304&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmFuc2Zlci54ZXRodWIuaGYuY28veG9yYnMvZGVmYXVsdC8wNTdhYjFjOTQwNTJhMGVlZDM4YWJjYzdhN2JhMDdlZWZmYTBhNTEyNzJjNmM2NjYwM2M1ZmVhMTU4OTE1OGFhP1gtWGV0LVNpZ25lZC1SYW5nZT1ieXRlcyUzRDAtNjYxNTU4NzgmWC1YZXQtU2Vzc2lvbi1JZD0wMUs1SlpTU1FNU0pWSzFFMlRNUVcxS05FQyIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc1ODM1NjMwNH19fV19&Signature=FDnxir0kKauWUCRE-xSQq9MNRhClsS8QoYQ1~fNcBGwgfksPLyYck2sCuRjcgIEnVFYC2ZYEUfzVcGJ54UcttBk95ACIXx5psAoY~-tQEva6lH9gvAnQyOb60IpKOEoW5phJbGWU1UTE7~GPAgVqOYQPHuEUZqrgxgSijl3OUWB-igwSxNh0qEzqBwLcttLQJQ7PNyjxabSQg5n4rpHKk5YiVG0oUHQnGM2ZJSG28zZVkoXi1dJWicBbLTkz09ciIGYzy1Bd8rurO7Y9080LEN8Te32bfhpnbOXdAuw0MxCFk0pGt9PSJGdS~Wjs31M9WWxnZQNzfiUJW7ef4O3~PA__&Key-Pair-Id=K2L8F4GPSG1IFC", source: hyper_util::client::legacy::Error(Connect, Custom { kind: Other, error: Custom { kind: UnexpectedEof, error: "tls handshake eof" } }) }). Retrying...[0m
+    [2;3mat[0m /home/runner/work/xet-core/xet-core/cas_client/src/http_client.rs:226
+
+  [2m2025-09-20T07:19:31.222705Z[0m [33m WARN[0m  [33mRetry attempt #0. Sleeping 2.005674388s before the next attempt[0m
+    [2;3mat[0m /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/reqwest-retry-0.7.0/src/middleware.rs:171
+
+Fetching 1 files:   0%|          | 0/1 [00:00<?, ?it/s]Fetching 1 files: 100%|██████████| 1/1 [00:00<00:00, 17260.51it/s]
+Fetching 1 files:   0%|          | 0/1 [00:00<?, ?it/s]Fetching 1 files: 100%|██████████| 1/1 [00:00<00:00, 34663.67it/s]
+`torch_dtype` is deprecated! Use `dtype` instead!
+Device set to use cuda:0
+`return_token_timestamps` is deprecated for WhisperFeatureExtractor and will be removed in Transformers v5. Use `return_attention_mask` instead, as the number of frames can be inferred from it.
+[INFO] 请不吝点赞 订阅 转发 打赏支持明镜与点点栏目
+[INFO] 请不吝点赞 订阅 转发 打赏支持明镜与点点栏目
+[INFO] 请不吝点赞 订阅 转发 打赏支持明镜与点点栏目
+[INFO] 请不吝点赞 订阅 转发 打赏支持明镜与点点栏目
+[INFO] 我拿一个水平
+[INFO] 帮我拿一个水瓶
+[INFO] 帮我拿一个鼠标
+[2m2025-09-20T07:21:01.104787Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(019965ff-55af-7416-a340-e49344024b6f) was still not dropped after 1s -> ignoring it

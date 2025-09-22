@@ -1,0 +1,10 @@
+/home/dora/dora_ws/dora_robot_single/python_nodes/dora-object-to-pose/target/release/deps/dora_runtime-18c7ad588ac4040f.d: /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-runtime-0.3.11/src/lib.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-runtime-0.3.11/src/operator/mod.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-runtime-0.3.11/src/operator/channel.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-runtime-0.3.11/src/operator/shared_lib.rs
+
+/home/dora/dora_ws/dora_robot_single/python_nodes/dora-object-to-pose/target/release/deps/libdora_runtime-18c7ad588ac4040f.rlib: /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-runtime-0.3.11/src/lib.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-runtime-0.3.11/src/operator/mod.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-runtime-0.3.11/src/operator/channel.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-runtime-0.3.11/src/operator/shared_lib.rs
+
+/home/dora/dora_ws/dora_robot_single/python_nodes/dora-object-to-pose/target/release/deps/libdora_runtime-18c7ad588ac4040f.rmeta: /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-runtime-0.3.11/src/lib.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-runtime-0.3.11/src/operator/mod.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-runtime-0.3.11/src/operator/channel.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-runtime-0.3.11/src/operator/shared_lib.rs
+
+/home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-runtime-0.3.11/src/lib.rs:
+/home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-runtime-0.3.11/src/operator/mod.rs:
+/home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-runtime-0.3.11/src/operator/channel.rs:
+/home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-runtime-0.3.11/src/operator/shared_lib.rs:

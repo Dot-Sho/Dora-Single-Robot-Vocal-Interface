@@ -1,0 +1,27 @@
+send audio
+send audio
+send audio
+send audio
+[2m2025-09-20T07:17:07.615488Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(019965fb-cdbc-714b-a775-1289e0c6b301) was still not dropped after 1s -> ignoring it
+[2m2025-09-20T07:17:07.715723Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(019965fb-ce27-7f53-abad-899157ab93d0) was still not dropped after 1s -> ignoring it
+[2m2025-09-20T07:17:07.815822Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(019965fb-ce91-7633-9749-f6e03035074d) was still not dropped after 1s -> ignoring it
+[2m2025-09-20T07:17:07.915913Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(019965fb-cefc-768b-94ea-de7279f5f06c) was still not dropped after 1s -> ignoring it
+[2m2025-09-20T07:17:08.016002Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(019965fb-cf67-74a1-936d-c6e7c302252e) was still not dropped after 1s -> ignoring it
+[2m2025-09-20T07:17:08.116102Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(019965fb-cfd1-73da-b99b-47c1ce0799c8) was still not dropped after 1s -> ignoring it
+[2m2025-09-20T07:17:08.216204Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(019965fb-d03c-72ad-a401-78cdbde3e000) was still not dropped after 1s -> ignoring it
+[2m2025-09-20T07:17:08.316308Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(019965fb-d0a7-7d4b-80a1-39f742db0164) was still not dropped after 1s -> ignoring it
+[2m2025-09-20T07:17:08.416402Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(019965fb-d111-712d-850a-5ee89132715d) was still not dropped after 1s -> ignoring it
+[2m2025-09-20T07:17:08.516487Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(019965fb-d17c-770f-bf13-fa8e68a48a4f) was still not dropped after 1s -> ignoring it
+[2m2025-09-20T07:17:08.616575Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(019965fb-d1e7-708a-93d4-6f242d5350fd) was still not dropped after 1s -> ignoring it
+[2m2025-09-20T07:17:08.716682Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(019965fb-d251-7f72-8044-a4a5ca4446b2) was still not dropped after 1s -> ignoring it
+[2m2025-09-20T07:17:08.816900Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(019965fb-d2bc-7480-ba58-96fd7cbbcc3c) was still not dropped after 1s -> ignoring it
+[2m2025-09-20T07:17:08.917003Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(019965fb-d327-7bf7-8d5b-303b64cad341) was still not dropped after 1s -> ignoring it
+[2m2025-09-20T07:17:09.017100Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(019965fb-d391-7cae-9dd3-0b113d6d403b) was still not dropped after 1s -> ignoring it
+[2m2025-09-20T07:17:09.117199Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(019965fb-d3fc-7135-94c2-a61399a88d64) was still not dropped after 1s -> ignoring it
+[2m2025-09-20T07:17:09.217296Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(019965fb-d467-79db-9980-f260f6d5a8f3) was still not dropped after 1s -> ignoring it
+[2m2025-09-20T07:17:09.317482Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(019965fb-d4d1-7791-961b-109d9c4ba1a0) was still not dropped after 1s -> ignoring it
+[2m2025-09-20T07:17:09.417693Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(019965fb-d53c-73d2-8284-91cb3fb54798) was still not dropped after 1s -> ignoring it
+[2m2025-09-20T07:17:09.517782Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(019965fb-d5a7-7559-a5d7-3becf9996919) was still not dropped after 1s -> ignoring it
+[2m2025-09-20T07:17:09.617871Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(019965fb-d611-72b6-8fe3-6f5d6e86bb88) was still not dropped after 1s -> ignoring it
+[2m2025-09-20T07:17:09.717975Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(019965fb-d67c-7ec5-8ad6-83218f22b341) was still not dropped after 1s -> ignoring it
+[2m2025-09-20T07:17:09.818079Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(019965fb-d6e7-79f1-808d-e29a88e13109) was still not dropped after 1s -> ignoring it

@@ -1,0 +1,4 @@
+cargo:warning='AMENT_PREFIX_PATH not set'
+cargo:rerun-if-env-changed=AMENT_PREFIX_PATH
+cargo:rerun-if-changed=
+cargo:rustc-env=MESSAGES_PATH=/home/dora/dora_ws/dora_robot_single/python_nodes/dora-object-to-pose/target/release/build/dora-ros2-bridge-645c14abc1c69ce1/out/messages.rs

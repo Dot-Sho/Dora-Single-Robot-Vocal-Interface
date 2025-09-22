@@ -1,0 +1,2 @@
+[console_scripts]
+dora-tcp-pc = dora_tcp_pc.tcp_pc:main

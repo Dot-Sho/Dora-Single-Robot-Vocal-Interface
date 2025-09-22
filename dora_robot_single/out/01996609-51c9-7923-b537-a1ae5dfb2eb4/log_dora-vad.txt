@@ -1,0 +1,13 @@
+send audio
+send audio
+send audio
+send audio
+[2m2025-09-20T07:32:36.783748Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(01996609-fea4-756f-bf48-d1a56c76d896) was still not dropped after 1s -> ignoring it
+[2m2025-09-20T07:32:36.883931Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(01996609-ff0f-7aa9-92c3-4799f4e143cb) was still not dropped after 1s -> ignoring it
+[2m2025-09-20T07:32:36.984144Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(01996609-ff7a-75ff-8b1b-cda208c541bf) was still not dropped after 1s -> ignoring it
+[2m2025-09-20T07:32:37.084306Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(01996609-ffe4-7f79-b8ed-0d6033900306) was still not dropped after 1s -> ignoring it
+[2m2025-09-20T07:32:37.184482Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(0199660a-004f-7de1-a6db-ab6cc6263868) was still not dropped after 1s -> ignoring it
+[2m2025-09-20T07:32:37.284642Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(0199660a-00ba-7b94-a272-e30c3dec5692) was still not dropped after 1s -> ignoring it
+[2m2025-09-20T07:32:37.384743Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(0199660a-0124-76c0-9715-c7f304e77567) was still not dropped after 1s -> ignoring it
+[2m2025-09-20T07:32:37.484828Z[0m [33m WARN[0m [2mdora_node_api::event_stream::thread[0m[2m:[0m timeout: node finished, but token DropToken(0199660a-018f-7772-83ae-a3f726f156b3) was still not dropped after 1s -> ignoring it
+[2m2025-09-20T07:32:39.485601Z[0m [33m WARN[0m [2mdora_node_api::node[0m[2m:[0m timeout while waiting for drop tokens; closing 3 shared memory regions that might not yet been mapped.

@@ -1,0 +1,15 @@
+INFO:root:Listening on port 5002
+INFO:root:Connected by ('192.168.2.10', 50672)
+INFO:root:Forwarded depth to Dora
+INFO:root:Forwarded image_depth to Dora
+Traceback (most recent call last):
+  File "/home/dora/miniconda3/envs/dora/bin/dora-tcp-pc", line 7, in <module>
+    sys.exit(main())
+  File "/home/dora/dora_ws/dora_robot_single/python_nodes/dora-tcp-pc/dora_tcp_pc/tcp_pc.py", line 72, in main
+    data, metadata = receiver._unpack(conn)
+  File "/home/dora/dora_ws/dora_robot_single/python_nodes/dora-tcp-pc/dora_tcp_pc/tcp_pc.py", line 29, in _unpack
+    header = self._recv_exact(conn, 16)
+  File "/home/dora/dora_ws/dora_robot_single/python_nodes/dora-tcp-pc/dora_tcp_pc/tcp_pc.py", line 22, in _recv_exact
+    raise ConnectionError("Connection closed")
+ConnectionError: Connection closed
+[2m2025-09-20T08:16:23.859281Z[0m [33m WARN[0m [2mdora_node_api::node[0m[2m:[0m timeout while waiting for drop tokens; closing 2 shared memory regions that might not yet been mapped.

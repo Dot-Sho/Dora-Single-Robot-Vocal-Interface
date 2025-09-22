@@ -1,0 +1,7 @@
+/home/dora/dora_ws/dora_robot_single/python_nodes/dora-object-to-pose/target/release/deps/indenter-d228f717df4de11b.d: /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/indenter-0.3.4/src/lib.rs
+
+/home/dora/dora_ws/dora_robot_single/python_nodes/dora-object-to-pose/target/release/deps/libindenter-d228f717df4de11b.rlib: /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/indenter-0.3.4/src/lib.rs
+
+/home/dora/dora_ws/dora_robot_single/python_nodes/dora-object-to-pose/target/release/deps/libindenter-d228f717df4de11b.rmeta: /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/indenter-0.3.4/src/lib.rs
+
+/home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/indenter-0.3.4/src/lib.rs:

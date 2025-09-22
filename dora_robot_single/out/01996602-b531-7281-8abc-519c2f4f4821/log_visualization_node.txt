@@ -1,0 +1,36 @@
+2025-09-20 15:24:38,028 [INFO]: Rerun可视化节点启动 [main.py:384]  [run]
+[2025-09-20T07:24:38Z INFO  re_grpc_server] Listening for gRPC connections on 0.0.0.0:9876. Connect by running `rerun --connect rerun+http://127.0.0.1:9876/proxy`
+[2025-09-20T07:24:38Z INFO  winit::platform_impl::linux::x11::window] Guessed window scale factor: 1
+2025-09-20 15:24:38,220 [INFO]: [Rerun] 可视化线程已启动 [main.py:294]  [_rerun_update_thread]
+[2025-09-20T07:24:38Z WARN  wgpu_hal::vulkan::instance] Unable to find extension: VK_EXT_physical_device_drm
+[2025-09-20T07:24:38Z WARN  wgpu_hal::gles::adapter] Detected skylake derivative running on mesa i915. Clears to srgb textures will use manual shader clears.
+[2025-09-20T07:24:38Z WARN  wgpu_hal::gles::adapter] Detected skylake derivative running on mesa i915. Clears to srgb textures will use manual shader clears.
+[2025-09-20T07:24:38Z INFO  egui_wgpu] There were 4 available wgpu adapters: {backend: Vulkan, device_type: IntegratedGpu, name: "Intel(R) Graphics (ARL)", driver: "Intel open-source Mesa driver", driver_info: "Mesa 25.0.7-0ubuntu0.24.04.2", vendor: Intel (0x8086), device: 0x7D67}, {backend: Vulkan, device_type: DiscreteGpu, name: "NVIDIA GeForce RTX 5090 Laptop GPU", driver: "NVIDIA", driver_info: "570.172.08", vendor: NVIDIA (0x10DE), device: 0x2C58}, {backend: Vulkan, device_type: Cpu, name: "llvmpipe (LLVM 20.1.2, 256 bits)", driver: "llvmpipe", driver_info: "Mesa 25.0.7-0ubuntu0.24.04.2 (LLVM 20.1.2)", vendor: Mesa (0x10005)}, {backend: Gl, device_type: IntegratedGpu, name: "Mesa Intel(R) Graphics (ARL)", driver_info: "4.6 (Core Profile) Mesa 25.0.7-0ubuntu0.24.04.2", vendor: Intel (0x8086)}
+2025-09-20 15:24:43,043 [INFO]: [Visualization Node] 节点初始化成功 / Node initialized successfully [event_loop.py:497]  [run]
+2025-09-20 15:24:43,045 [INFO]: [Visualization Node] 节点使用线程池 / Node use thread pool [event_loop.py:508]  [run]
+2025-09-20 15:24:56,339 [INFO]: [收到whisper描述: 对 [main.py:200]  [handle_text_whisper]
+2025-09-20 15:24:59,436 [INFO]: [收到whisper描述: 我觉得对自己的提升你就应该要 [main.py:200]  [handle_text_whisper]
+2025-09-20 15:25:07,535 [INFO]: [收到whisper描述: 感谢观看 [main.py:200]  [handle_text_whisper]
+2025-09-20 15:25:15,638 [INFO]: [收到whisper描述: 我想问一下就是说如果说有机会的话 [main.py:200]  [handle_text_whisper]
+2025-09-20 15:25:23,792 [INFO]: [收到whisper描述: 我就是需要我因为我这个毕业到就是拿完店到 [main.py:200]  [handle_text_whisper]
+2025-09-20 15:25:31,868 [INFO]: [收到whisper描述: 有个两三个月的空中期在这个空中期之间的话需要我几天去学习或者说要介绍 [main.py:200]  [handle_text_whisper]
+2025-09-20 15:25:40,944 [INFO]: [收到whisper描述: 感谢观看 谢 [main.py:200]  [handle_text_whisper]
+2025-09-20 15:25:49,407 [INFO]: [收到whisper描述: 嗯啊啊啊啊 [main.py:200]  [handle_text_whisper]
+2025-09-20 15:25:57,089 [INFO]: [收到whisper描述: 谢谢观看  [main.py:200]  [handle_text_whisper]
+2025-09-20 15:26:05,547 [INFO]: [收到whisper描述: 请不吝点赞 订阅 转发 打赏支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与 [main.py:200]  [handle_text_whisper]
+2025-09-20 15:26:13,624 [INFO]: [收到whisper描述: 请不吝点赞 订阅 转发 打赏支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与点点栏目的支持明镜与 [main.py:200]  [handle_text_whisper]
+2025-09-20 15:26:21,840 [INFO]: [收到whisper描述: 感谢您的 [main.py:200]  [handle_text_whisper]
+2025-09-20 15:26:23,828 [INFO]: [摄像头] 接收到图像: 640x480, 编码: bgr8 [main.py:272]  [handle_image]
+2025-09-20 15:26:24,608 [INFO]: [摄像头] 接收到图像: 640x480, 编码: bgr8 [main.py:272]  [handle_image]
+2025-09-20 15:26:25,416 [INFO]: [摄像头] 接收到图像: 640x480, 编码: bgr8 [main.py:272]  [handle_image]
+2025-09-20 15:26:26,253 [INFO]: [摄像头] 接收到图像: 640x480, 编码: bgr8 [main.py:272]  [handle_image]
+2025-09-20 15:26:27,069 [INFO]: [摄像头] 接收到图像: 640x480, 编码: bgr8 [main.py:272]  [handle_image]
+2025-09-20 15:26:27,882 [INFO]: [摄像头] 接收到图像: 640x480, 编码: bgr8 [main.py:272]  [handle_image]
+2025-09-20 15:26:28,704 [INFO]: [摄像头] 接收到图像: 640x480, 编码: bgr8 [main.py:272]  [handle_image]
+2025-09-20 15:26:28,783 [INFO]: [收到whisper描述: 请不吝点赞 订阅 转发 打赏支持明镜与点点栏目 [main.py:200]  [handle_text_whisper]
+2025-09-20 15:26:29,520 [INFO]: [摄像头] 接收到图像: 640x480, 编码: bgr8 [main.py:272]  [handle_image]
+2025-09-20 15:26:30,339 [INFO]: [摄像头] 接收到图像: 640x480, 编码: bgr8 [main.py:272]  [handle_image]
+2025-09-20 15:26:31,001 [INFO]: [Visualization Node] 收到停止事件 / Received stop event [event_loop.py:224]  [<lambda>]
+2025-09-20 15:26:31,010 [INFO]: [Visualization Node] 事件循环结束 / Event loop ended [event_loop.py:589]  [run]
+2025-09-20 15:26:31,010 [INFO]: [Rerun] 可视化线程已结束 [main.py:380]  [_rerun_update_thread]
+2025-09-20 15:26:31,011 [INFO]: Rerun可视化节点已关闭 [main.py:400]  [run]

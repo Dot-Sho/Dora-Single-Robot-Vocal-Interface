@@ -1,0 +1,11 @@
+/home/dora/dora_ws/dora_robot_single/python_nodes/dora-object-to-pose/target/release/deps/raw_sync_2-45e926b3e7c226a1.d: /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raw_sync_2-0.1.5/src/lib.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raw_sync_2-0.1.5/src/events/mod.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raw_sync_2-0.1.5/src/locks/mod.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raw_sync_2-0.1.5/src/events/unix.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raw_sync_2-0.1.5/src/locks/unix.rs
+
+/home/dora/dora_ws/dora_robot_single/python_nodes/dora-object-to-pose/target/release/deps/libraw_sync_2-45e926b3e7c226a1.rlib: /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raw_sync_2-0.1.5/src/lib.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raw_sync_2-0.1.5/src/events/mod.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raw_sync_2-0.1.5/src/locks/mod.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raw_sync_2-0.1.5/src/events/unix.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raw_sync_2-0.1.5/src/locks/unix.rs
+
+/home/dora/dora_ws/dora_robot_single/python_nodes/dora-object-to-pose/target/release/deps/libraw_sync_2-45e926b3e7c226a1.rmeta: /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raw_sync_2-0.1.5/src/lib.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raw_sync_2-0.1.5/src/events/mod.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raw_sync_2-0.1.5/src/locks/mod.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raw_sync_2-0.1.5/src/events/unix.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raw_sync_2-0.1.5/src/locks/unix.rs
+
+/home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raw_sync_2-0.1.5/src/lib.rs:
+/home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raw_sync_2-0.1.5/src/events/mod.rs:
+/home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raw_sync_2-0.1.5/src/locks/mod.rs:
+/home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raw_sync_2-0.1.5/src/events/unix.rs:
+/home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raw_sync_2-0.1.5/src/locks/unix.rs:

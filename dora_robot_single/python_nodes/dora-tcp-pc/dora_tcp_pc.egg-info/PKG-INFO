@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: dora-tcp-pc
+Version: 0.1.0
+Summary: Dora TCP 接收节点（边缘服务器端）
+License: MIT
+Requires-Python: >=3.8
+Requires-Dist: dora-rs>=0.3.9
+Requires-Dist: pyarrow>=15.0.0
+Requires-Dist: numpy>=1.22.0

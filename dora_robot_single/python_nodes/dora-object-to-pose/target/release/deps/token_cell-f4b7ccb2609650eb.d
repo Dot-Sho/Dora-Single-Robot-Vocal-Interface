@@ -1,0 +1,11 @@
+/home/dora/dora_ws/dora_robot_single/python_nodes/dora-object-to-pose/target/release/deps/token_cell-f4b7ccb2609650eb.d: /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/token-cell-2.0.0/src/lib.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/token-cell-2.0.0/src/core.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/token-cell-2.0.0/src/ghost.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/token-cell-2.0.0/src/macros.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/token-cell-2.0.0/src/monads.rs
+
+/home/dora/dora_ws/dora_robot_single/python_nodes/dora-object-to-pose/target/release/deps/libtoken_cell-f4b7ccb2609650eb.rlib: /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/token-cell-2.0.0/src/lib.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/token-cell-2.0.0/src/core.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/token-cell-2.0.0/src/ghost.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/token-cell-2.0.0/src/macros.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/token-cell-2.0.0/src/monads.rs
+
+/home/dora/dora_ws/dora_robot_single/python_nodes/dora-object-to-pose/target/release/deps/libtoken_cell-f4b7ccb2609650eb.rmeta: /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/token-cell-2.0.0/src/lib.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/token-cell-2.0.0/src/core.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/token-cell-2.0.0/src/ghost.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/token-cell-2.0.0/src/macros.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/token-cell-2.0.0/src/monads.rs
+
+/home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/token-cell-2.0.0/src/lib.rs:
+/home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/token-cell-2.0.0/src/core.rs:
+/home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/token-cell-2.0.0/src/ghost.rs:
+/home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/token-cell-2.0.0/src/macros.rs:
+/home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/token-cell-2.0.0/src/monads.rs:

@@ -1,0 +1,14 @@
+/home/dora/dora_ws/dora_robot_single/python_nodes/dora-object-to-pose/target/release/deps/dora_core-05d5fbed8a72517b.d: /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-core-0.3.11/src/lib.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-core-0.3.11/src/descriptor/mod.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-core-0.3.11/src/descriptor/validate.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-core-0.3.11/src/descriptor/visualize.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-core-0.3.11/src/metadata.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-core-0.3.11/src/topics.rs
+
+/home/dora/dora_ws/dora_robot_single/python_nodes/dora-object-to-pose/target/release/deps/libdora_core-05d5fbed8a72517b.rlib: /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-core-0.3.11/src/lib.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-core-0.3.11/src/descriptor/mod.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-core-0.3.11/src/descriptor/validate.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-core-0.3.11/src/descriptor/visualize.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-core-0.3.11/src/metadata.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-core-0.3.11/src/topics.rs
+
+/home/dora/dora_ws/dora_robot_single/python_nodes/dora-object-to-pose/target/release/deps/libdora_core-05d5fbed8a72517b.rmeta: /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-core-0.3.11/src/lib.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-core-0.3.11/src/descriptor/mod.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-core-0.3.11/src/descriptor/validate.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-core-0.3.11/src/descriptor/visualize.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-core-0.3.11/src/metadata.rs /home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-core-0.3.11/src/topics.rs
+
+/home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-core-0.3.11/src/lib.rs:
+/home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-core-0.3.11/src/descriptor/mod.rs:
+/home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-core-0.3.11/src/descriptor/validate.rs:
+/home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-core-0.3.11/src/descriptor/visualize.rs:
+/home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-core-0.3.11/src/metadata.rs:
+/home/dora/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dora-core-0.3.11/src/topics.rs:
+
+# env-dep:CARGO_PKG_VERSION=0.3.11

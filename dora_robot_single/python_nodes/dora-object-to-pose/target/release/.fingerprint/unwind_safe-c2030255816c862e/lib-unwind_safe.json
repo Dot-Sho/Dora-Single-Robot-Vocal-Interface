@@ -1,0 +1,1 @@
+{"rustc":12013579709055016942,"features":"[]","declared_features":"[\"nightly\", \"ui-tests\"]","target":15519732514569515653,"profile":1369601567987815722,"path":130109880131658252,"deps":[],"local":[{"CheckDepInfo":{"dep_info":"release/.fingerprint/unwind_safe-c2030255816c862e/dep-lib-unwind_safe","checksum":false}}],"rustflags":[],"config":2069994364910194474,"compile_kind":0}
